@@ -16,7 +16,7 @@ The platform is designed to support organizations in understanding regulatory re
 
 TrustLayer AI is a developed application currently maintained and operated in a local development environment.
 
-| Area | Current status |
+| Area | Current Status |
 |---|---|
 | Frontend development | Completed locally |
 | Backend development | Completed locally |
@@ -28,7 +28,7 @@ TrustLayer AI is a developed application currently maintained and operated in a 
 | External AI provider connectivity | Not yet configured |
 | Production validation and security assessment | Further work required |
 
-This repository represents the private implementation project. It should not be interpreted as evidence of a deployed or production-ready SaaS service.
+This public repository is a portfolio showcase of TrustLayer AI. It presents selected product capabilities and application interfaces. The complete proprietary implementation and source code are maintained separately in a private repository.
 
 ---
 
@@ -73,6 +73,7 @@ This repository represents the private implementation project. It should not be 
 - Corrective-action management.
 
 ### 7. AI Intelligence
+
 The application includes locally implemented intelligence and orchestration components intended to support:
 
 - Compliance requirement analysis.
@@ -82,7 +83,7 @@ The application includes locally implemented intelligence and orchestration comp
 - Risk intelligence.
 - Context-aware recommendations and retrieval workflows.
 
-External AI provider connectivity is not currently configured. Locally available deterministic processing and fallback mechanisms must not be confused with live external AI model inference.
+**AI connectivity status:** External AI provider connectivity is not currently configured. Locally available deterministic processing and fallback mechanisms must not be confused with live external AI model inference.
 
 ---
 
@@ -118,7 +119,7 @@ The architecture is designed with future integration of managed infrastructure a
 
 ## Implemented Locally vs. Planned Infrastructure
 
-| Subsystem | Implemented locally | Planned or not yet provisioned |
+| Subsystem | Implemented Locally | Planned or Not Yet Provisioned |
 |---|---|---|
 | Relational database | SQLite | Managed PostgreSQL |
 | Caching and background processing | In-process execution | Redis and Celery workers |
@@ -188,7 +189,7 @@ Future development and commercialisation activities include:
 
 The application architecture, source code, workflows, business logic and associated implementation materials are proprietary intellectual property.
 
-Copyright © Iqbal Ahmed Khan. All rights reserved.
+**Copyright © Iqbal Ahmed Khan. All rights reserved.**
 
 Unauthorised copying, redistribution, commercial use or modification is not permitted without prior written authorisation.
 
@@ -196,11 +197,13 @@ Unauthorised copying, redistribution, commercial use or modification is not perm
 
 ## Project Information
 
-**Project:** TrustLayer AI  
-**Category:** Governance, Risk & Compliance (GRC)  
-**Application Type:** Enterprise-oriented SaaS platform  
-**Development Status:** Locally developed; awaiting production infrastructure and deployment  
-**Founder & Product Creator:** Iqbal Ahmed Khan
+| Field | Details |
+|---|---|
+| Project | TrustLayer AI |
+| Category | Governance, Risk & Compliance (GRC) |
+| Application Type | Enterprise-oriented SaaS platform |
+| Development Status | Locally developed; awaiting production infrastructure and deployment |
+| Founder & Product Creator | Iqbal Ahmed Khan |
 
 ---
 
