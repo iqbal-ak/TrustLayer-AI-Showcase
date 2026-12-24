@@ -20,6 +20,51 @@ The platform provides structured workflows for managing compliance frameworks, e
 
 Its architecture also includes an application-level intelligence layer designed to support analysis, mapping assistance and context-aware recommendations.
 
+
+## Product Screenshots
+
+The following screenshots demonstrate selected interfaces and workflows from the locally developed TrustLayer AI application.
+
+<p align="center">
+  <img src="01-executive-dashboard.png.png" width="48%" alt="Executive Dashboard" />
+  <img src="02-executive-overview.png.png" width="48%" alt="Executive Overview" />
+</p>
+<p align="center">
+  <strong>Executive Dashboard</strong> &nbsp; | &nbsp; <strong>Executive Overview</strong>
+</p>
+
+<p align="center">
+  <img src="03-framework-progress.png.png" width="48%" alt="Framework Progress" />
+  <img src="04-risk-heatmap.png.png" width="48%" alt="Risk Heatmap" />
+</p>
+<p align="center">
+  <strong>Framework Progress</strong> &nbsp; | &nbsp; <strong>Risk Heatmap</strong>
+</p>
+
+<p align="center">
+  <img src="05-remediation-pipeline.png.png" width="48%" alt="Remediation Pipeline" />
+  <img src="06-ai-recommendations.png.png" width="48%" alt="AI Recommendations" />
+</p>
+<p align="center">
+  <strong>Remediation Pipeline</strong> &nbsp; | &nbsp; <strong>AI Recommendations</strong>
+</p>
+
+<p align="center">
+  <img src="07-risk-register.png.png" width="48%" alt="Risk Register" />
+  <img src="09-evidence-coverage.png.png" width="48%" alt="Evidence Coverage" />
+</p>
+<p align="center">
+  <strong>Risk Register</strong> &nbsp; | &nbsp; <strong>Evidence Coverage</strong>
+</p>
+
+<p align="center">
+  <img src="08-quick-actions.png.png" width="65%" alt="Quick Actions" />
+</p>
+<p align="center">
+  <strong>Quick Actions</strong>
+</p>
+
+
 ## Key Capabilities
 
 ### 1. Compliance Management
