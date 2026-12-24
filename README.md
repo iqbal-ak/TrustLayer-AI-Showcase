@@ -2,209 +2,244 @@
 
 ### Enterprise Governance, Risk & Compliance Intelligence Platform
 
-**An AI-native platform designed to help organizations manage compliance, assess risks, organize evidence and strengthen governance workflows.**
+**Bringing governance, risk and compliance workflows together in one intelligent platform.**
 
-TrustLayer AI is an integrated Governance, Risk and Compliance (GRC) application developed to bring compliance management, control assessments, evidence management, risk intelligence, audit preparation and remediation workflows into a unified platform.
+TrustLayer AI is an AI-native Governance, Risk and Compliance (GRC) platform designed to help organisations manage compliance requirements, assess risks, organise evidence, prepare for audits and coordinate remediation activities through a unified application.
 
-The platform is designed to support organizations in understanding regulatory requirements, evaluating their compliance posture, identifying potential gaps and managing corrective actions through structured workflows and intelligent assistance.
-
-**Founder & Product Creator:** Iqbal Ahmed Khan
+The platform brings together compliance management, control assessments, cross-framework mapping, evidence intelligence, risk management, audit preparation and governance workflows.
 
 ---
 
-## Development Status
+## Project Overview
 
-TrustLayer AI is a developed application currently maintained and operated in a local development environment.
+Organisations often manage governance, risk and compliance activities across disconnected tools, documents and manual processes. This can make it difficult to maintain visibility into compliance posture, identify gaps, organise evidence and coordinate corrective actions.
 
-| Area | Current Status |
-|---|---|
-| Frontend development | Completed locally |
-| Backend development | Completed locally |
-| Local application execution | Available |
-| Cloud infrastructure | Not yet configured |
-| Production deployment | Not yet completed |
-| Live public demonstration | Not available |
-| Production customer usage | Not commenced |
-| External AI provider connectivity | Not yet configured |
-| Production validation and security assessment | Further work required |
+TrustLayer AI is designed to bring these activities into a unified environment.
 
-This public repository is a portfolio showcase of TrustLayer AI. It presents selected product capabilities and application interfaces. The complete proprietary implementation and source code are maintained separately in a private repository.
+The platform provides structured workflows for managing compliance frameworks, evaluating controls, identifying gaps, monitoring risks, organising evidence and supporting audit preparation.
 
----
+Its architecture also includes an application-level intelligence layer designed to support analysis, mapping assistance and context-aware recommendations.
 
-## Core Platform Capabilities
+## Key Capabilities
 
 ### 1. Compliance Management
-- Compliance framework management.
-- Control library and control assessments.
-- Compliance posture tracking.
-- Compliance gap identification.
-- Cross-framework control mapping.
-- Compliance history and progress tracking.
+- Compliance framework management
+- Centralised control library
+- Control assessments and status tracking
+- Compliance gap identification
+- Cross-framework control mapping
+- Compliance posture and progress tracking
+- Compliance history and reporting workflows
 
 ### 2. Risk Intelligence
-- Risk identification and assessment workflows.
-- Risk categorisation and prioritisation.
-- Risk exposure visibility.
-- Risk intelligence and recommendations.
-- Risk-related monitoring workflows.
+- Risk identification and assessment workflows
+- Risk categorisation and prioritisation
+- Risk exposure visibility
+- Risk monitoring workflows
+- Risk-related recommendations and insights
 
 ### 3. Evidence Management
-- Evidence organisation and management.
-- Evidence coverage tracking.
-- Evidence intelligence workflows.
-- Evidence association with compliance requirements and controls.
+- Centralised evidence organisation
+- Evidence coverage tracking
+- Association of evidence with controls and requirements
+- Evidence intelligence workflows
+- Improved visibility into evidence gaps
 
 ### 4. Audit Management
-- Audit preparation and management workflows.
-- Audit-related evidence organisation.
-- Audit tracking and reporting.
-- Compliance assessment support.
+- Audit preparation workflows
+- Evidence organisation and tracking
+- Compliance assessment support
+- Audit-related reporting and oversight
 
 ### 5. Policy Management
-- Policy management workflows.
-- Policy-related governance processes.
-- Policy organisation and oversight.
+- Policy management workflows
+- Governance process organisation
+- Policy oversight and tracking
 
 ### 6. Remediation Management
-- Compliance gap remediation workflows.
-- Finding prioritisation.
-- Remediation tracking.
-- Corrective-action management.
+- Compliance finding management
+- Gap remediation workflows
+- Finding prioritisation
+- Corrective action tracking
+- Remediation progress visibility
 
-### 7. AI Intelligence
+### 7. AI Intelligence Layer
 
-The application includes locally implemented intelligence and orchestration components intended to support:
+The application includes locally implemented intelligence and orchestration components designed to support:
 
-- Compliance requirement analysis.
-- Control mapping assistance.
-- Compliance gap identification.
-- Evidence intelligence.
-- Risk intelligence.
-- Context-aware recommendations and retrieval workflows.
+- Compliance requirement analysis
+- Control mapping assistance
+- Compliance gap identification
+- Evidence intelligence
+- Risk intelligence
+- Context-aware recommendations and information retrieval
 
-**AI connectivity status:** External AI provider connectivity is not currently configured. Locally available deterministic processing and fallback mechanisms must not be confused with live external AI model inference.
+**Important:** External AI provider connectivity is not currently configured. The AI-related interfaces and locally implemented processing workflows should not be interpreted as evidence of live external AI model inference.
+
+---
+
+## Product Interface
+
+TrustLayer AI includes dedicated application interfaces for compliance oversight, control assessments, framework mapping and intelligence workflows.
+
+The product interface is designed around structured navigation and centralised visibility into governance, risk and compliance activities.
+
+*Product screenshots can be added to this section as the showcase image files are organised in the repository.*
 
 ---
 
 ## Application Architecture
 
-TrustLayer AI is structured as a full-stack application with a frontend, backend services, data persistence and intelligence components.
+TrustLayer AI has been developed as a modular full-stack application.
 
-### Frontend
-- React
-- TypeScript
-- Vite
-- Component-based application architecture
-- Dashboard-oriented user interface
-- Vitest and Testing Library for frontend testing
+| Layer | Technology |
+|---|---|
+| Frontend | React, TypeScript, Vite |
+| UI Architecture | Component-based application architecture |
+| Frontend Testing | Vitest, Testing Library |
+| Backend | Python, FastAPI |
+| API Architecture | REST APIs |
+| Database | SQLite for local development |
+| Local Storage | Local filesystem |
+| Intelligence | Locally implemented processing and retrieval components |
+| Execution | Local development environment |
 
-### Backend
-- Python
-- FastAPI
-- REST API architecture
-- Authentication and authorisation workflows
-- Application service and business-logic layers
-- Backend automated testing
-
-### Data and Intelligence
-- SQLite for local relational persistence.
-- Local filesystem storage.
-- In-process execution and fallback mechanisms.
-- Locally implemented retrieval and intelligence components.
-
-The architecture is designed with future integration of managed infrastructure and external services in mind.
+The application separates frontend presentation, backend services, business logic and intelligence-related workflows.
 
 ---
 
-## Implemented Locally vs. Planned Infrastructure
+## Development and Infrastructure Status
 
-| Subsystem | Implemented Locally | Planned or Not Yet Provisioned |
+The application has been developed and is executable in a local development environment. Production infrastructure and deployment have not yet been completed.
+
+The following table distinguishes the current local development approach from potential production infrastructure.
+
+| Area | Current Development State | Potential Production Direction |
 |---|---|---|
-| Relational database | SQLite | Managed PostgreSQL |
-| Caching and background processing | In-process execution | Redis and Celery workers |
-| Vector storage | In-process vector store | Qdrant service |
-| Object storage | Local filesystem | S3-compatible object storage |
-| AI processing | Deterministic offline fallback | External AI provider connectivity |
-| Application hosting | Local development servers | Cloud hosting |
-| Monitoring | Locally exposed application metrics and instrumentation | Managed monitoring and telemetry infrastructure |
-| Secret management | Local environment configuration | Managed secret-management service |
-| Email and MFA delivery | Not configured for production | Production email and MFA providers |
+| Database | SQLite | Managed PostgreSQL |
+| Caching and background processing | In-process execution | Redis and Celery |
+| Vector storage | In-process vector storage | Qdrant service |
+| Object storage | Local filesystem | S3-compatible storage |
+| AI integration | Local processing and offline fallback | External AI provider integration |
+| Hosting | Local development servers | Cloud hosting |
+| Monitoring | Local metrics and instrumentation | Managed monitoring and telemetry |
+| Secrets management | Local environment configuration | Managed secrets service |
+| Email and MFA | Not configured for production | Production email and authentication providers |
 
-The presence of a planned integration in the architecture does not mean that the corresponding external service has been provisioned or is operational.
+The production column describes intended infrastructure direction, not services currently deployed or operational.
 
 ---
 
 ## Security and Governance Design
 
-The application includes locally implemented security and governance mechanisms, including:
+The application includes security-related and governance-oriented components such as:
 
-- Authentication and session-management workflows.
-- Role-based and attribute-based access-control mechanisms.
-- JWT-based authentication.
-- HttpOnly cookie support.
-- Audit-trail functionality.
-- Structured API access.
-- Compliance-oriented governance workflows.
+- Authentication and session management
+- Role-based and attribute-based access control
+- JWT-based authentication mechanisms
+- HttpOnly cookie support
+- Structured API access
+- Audit trail capabilities
+- Governance and compliance workflows
 
-These capabilities require further independent security assessment and production validation before enterprise deployment.
-
----
-
-## Technology and Development Approach
-
-TrustLayer AI has been developed using AI-assisted software development alongside product architecture, workflow design, integration planning and application-level testing.
-
-The development approach focuses on:
-
-- Modular application architecture.
-- Separation of frontend and backend responsibilities.
-- Structured business workflows.
-- Extensible intelligence components.
-- Compliance-oriented data organisation.
-- Future infrastructure scalability.
+These are application-level implementations. Independent security assessment, production configuration, deployment hardening and validation remain necessary before the platform can be considered production-ready.
 
 ---
 
-## Deployment Status and Future Roadmap
+## Development Approach
 
-The application currently operates in a local development environment.
+TrustLayer AI was developed using an AI-assisted application development approach.
 
-Future development and commercialisation activities include:
+The development process involved:
 
-1. Production infrastructure configuration.
-2. Managed database and storage integration.
-3. External AI provider integration.
-4. Production authentication, email and MFA configuration.
-5. Independent security assessment.
-6. Performance, scalability and reliability testing.
-7. Deployment and operational monitoring.
-8. Controlled pilot programmes and customer validation.
+- Product conceptualisation and requirements definition
+- Application architecture and workflow planning
+- Frontend and backend development
+- Integration of application components
+- Functional testing and debugging
+- Iterative product refinement
+
+AI-assisted development tools were used as part of the implementation process, with product direction, architecture decisions and workflow design guided by the product creator.
+
+---
+
+## Development Roadmap
+
+The next development stage focuses on infrastructure readiness, validation and controlled deployment.
+
+Planned areas include:
+
+1. Production cloud infrastructure configuration
+2. Migration to managed database and storage services
+3. External AI provider integration
+4. Production authentication, email and MFA configuration
+5. Independent security assessment
+6. Performance, scalability and reliability testing
+7. Production deployment and monitoring
+8. Controlled pilot programmes and customer validation
+
+---
+
+## Current Project Status
+
+| Area | Status |
+|---|---|
+| Product concept and architecture | Developed |
+| Frontend application | Developed locally |
+| Backend application | Developed locally |
+| Core GRC workflows | Implemented locally |
+| Application intelligence components | Implemented locally |
+| Local application execution | Available |
+| Production cloud infrastructure | Not configured |
+| External AI provider connectivity | Not configured |
+| Production deployment | Not completed |
+| Independent security validation | Pending |
+| Live customer usage | Not commenced |
+
+**TrustLayer AI is currently a locally developed application awaiting production infrastructure configuration, further validation and deployment.**
+
+No live public demo or production service is currently being presented through this repository.
+
+---
+
+## About This Repository
+
+This is the public portfolio showcase repository for TrustLayer AI.
+
+It presents selected product capabilities, application interfaces, architecture information and development status.
+
+The complete proprietary implementation, source code, internal business logic and associated technical materials are maintained separately in a private repository.
+
+This public repository is not the production source code repository and does not provide the complete application implementation.
 
 ---
 
 ## Intellectual Property
 
-**TrustLayer AI is proprietary software.**
-
-The application architecture, source code, workflows, business logic and associated implementation materials are proprietary intellectual property.
+TrustLayer AI, including its product concept, application architecture, workflows, source code, business logic, designs and associated materials, is proprietary intellectual property.
 
 **Copyright © Iqbal Ahmed Khan. All rights reserved.**
 
-Unauthorised copying, redistribution, commercial use or modification is not permitted without prior written authorisation.
+No permission is granted to copy, reproduce, redistribute, modify, commercially exploit or create derivative works from proprietary materials without prior written authorisation from the rights holder.
 
 ---
 
 ## Project Information
 
-| Field | Details |
+| Detail | Information |
 |---|---|
 | Project | TrustLayer AI |
 | Category | Governance, Risk & Compliance (GRC) |
-| Application Type | Enterprise-oriented SaaS platform |
-| Development Status | Locally developed; awaiting production infrastructure and deployment |
-| Founder & Product Creator | Iqbal Ahmed Khan |
+| Product Type | Enterprise-oriented SaaS platform |
+| Development | Locally developed application |
+| Deployment | Not yet deployed |
+| Project Creator | Iqbal Ahmed Khan |
+| Repository | Public portfolio showcase |
 
 ---
 
-*TrustLayer AI — Bringing governance, risk and compliance workflows together in one intelligent platform.*
+## Closing
+
+TrustLayer AI is an effort to bring compliance management, risk intelligence, evidence organisation, audit preparation and remediation workflows into one integrated platform.
+
+**TrustLayer AI — Bringing governance, risk and compliance workflows together in one intelligent platform.**
